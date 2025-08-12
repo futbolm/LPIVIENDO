@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+     font-family: "Poppins", sans-serif;
+}
+
+.w100{
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0px 10px;
+}
+
+.navbar {
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+    width: 100%;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.logo img {
+    height: 30px;
+}
+
+.btn-categorias {
+    background-color: #e30613;
+    color: #fff;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: bold;
+}
+
+.menu-icon {
+    font-size: 18px;
+}
+
+.search-box {
+    flex: 1;
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    padding: 8px;
+}
+
+.search-box button {
+    background: none;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.user-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user-links a {
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.cart-icon {
+    font-size: 20px;
+}
+
+.mobile-menu-btn {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Menú móvil */
+.mobile-menu {
+    display: none;
+    flex-direction: column;
+    background-color: #fff;
+    padding: 10px;
+    border-top: 1px solid #ddd;
+}
+
+.mobile-menu a {
+    padding: 10px 0;
+    color: #333;
+    text-decoration: none;
+    border-bottom: 1px solid #ddd;
+}
+
+
+
+
+
+/* Responsive  menu de navegacion*/
+@media screen and (max-width: 768px) {
+    .search-box {
+        display: none;
+    }
+    .btn-categorias {
+        display: none;
+    }
+    .user-links {
+        display: none;
+    }
+    .mobile-menu-btn {
+        display: block;
+    }
+}
